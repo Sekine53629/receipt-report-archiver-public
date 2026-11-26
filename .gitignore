@@ -1,0 +1,54 @@
+# 設定ファイル（環境固有）
+config/config.json
+
+# ログファイル
+logs/*.log
+logs/*.txt
+
+# 一時ファイル
+*.tmp
+*.bak
+
+# テストデータ
+test_data/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Secrets
+.env
+*.pem
+*.key
+credentials*.json
+
+# 環境固有の設定・ログ（店舗コードやパスを含む）
+user_config.json
+rdas_error_*.log
+
+# Word文書（作成者情報を含むため md のみ管理。必要時に pandoc で再生成）
+*.docx
+~$*
+
+# 配布用ZIP（src/create_zip.ps1 で生成）
+deploy/*.zip
+deploy/temp_rdas/
+
+# IDE / ローカル設定
+.claude/settings.local.json
+.vscode/settings.json
+.idea/
+
+# Build artifacts
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# ユーザー提供データ
+input/*
+!input/README.md
+!input/.gitkeep

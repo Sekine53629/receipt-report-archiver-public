@@ -1,0 +1,131 @@
+{
+  "version": "1.0.0",
+  "network": {
+    "server_ip": "xxx.xxx.×××.×××",
+    "server_protocol": "smb",
+    "connection_timeout": 30,
+    "path_structure": {
+      "volume": "vol",
+      "division": "20_事業部名",
+      "department": "10_部門名",
+      "section": "01_課名",
+      "store_prefix": "0000001_サンプル店"
+    },
+    "path_template": "\\\\{server_ip}\\{volume}\\{division}\\{department}\\{section}\\{store_prefix}",
+    "server_share": "\\\\xxx.xxx.×××.×××\\shared",
+    "credentials": {
+      "username": "",
+      "password_encrypted": "",
+      "use_credentials": false,
+      "save_credentials": false
+    },
+    "fallback_servers": []
+  },
+  "store": {
+    "store_code": "0001",
+    "store_name": "サンプル店",
+    "store_folder": "0001_サンプル店"
+  },
+  "paths": {
+    "source_folder": "C:\\ReceiptReports",
+    "local_archive": "%USERPROFILE%\\Documents\\ReceiptArchive",
+    "template_folder": "template",
+    "output_folder": "output",
+    "output_structure": {
+      "use_store_folder": true,
+      "use_fiscal_period": true,
+      "use_monthly_folder": true,
+      "category_folder_format": "{number}_{name}"
+    },
+    "output_destinations": [
+      {
+        "type": "network",
+        "enabled": true,
+        "path_template": "{server_share}\\{store_folder}\\{fiscal_year}H{semester}_{semester_label}\\{year_month}\\{category_folder}"
+      },
+      {
+        "type": "local_backup",
+        "enabled": false,
+        "path_template": "{local_archive}\\{fiscal_year}H{semester}_{semester_label}\\{year_month}\\{category_folder}"
+      }
+    ]
+  },
+  "fiscal": {
+    "h1_start_month": 2,
+    "h1_end_month": 7,
+    "h2_start_month": 8,
+    "h2_end_month": 1,
+    "h1_label": "上期",
+    "h2_label": "下期"
+  },
+  "target_extensions": [".pdf", ".PDF", ".csv", ".CSV", ".zip", ".ZIP"],
+  "file_patterns": {
+    "pjry": { "csv_ids": ["pjry"], "pdf_prefixes": [], "keywords": ["送信データ集計"] },
+    "fixf": { "csv_ids": ["fixf"], "pdf_prefixes": [], "keywords": ["請求確定"] },
+    "hasp": { "csv_ids": ["hasp"], "pdf_prefixes": [], "keywords": ["ASP結果", "事務点検"] },
+    "uasp": { "csv_ids": ["uasp"], "pdf_prefixes": [], "keywords": ["受付処理結果"] },
+    "hjry": { "csv_ids": ["hjry"], "pdf_prefixes": [], "keywords": ["オンライン受領"] },
+    "kasp": { "csv_ids": ["kasp"], "pdf_prefixes": [], "keywords": ["オンライン確認試験"] },
+    "fmei": { "csv_ids": ["fmei"], "pdf_prefixes": [], "keywords": ["振込額明細"] },
+    "fggk": { "csv_ids": ["fggk"], "pdf_prefixes": [], "keywords": ["振込額合計"] },
+    "tgft": { "csv_ids": ["tgft"], "pdf_prefixes": ["03_"], "keywords": ["当座口振込", "振込通知"] },
+    "zogn": { "csv_ids": ["zogn"], "pdf_prefixes": [], "keywords": ["増減点"] },
+    "henr": { "csv_ids": ["henr"], "pdf_prefixes": [], "keywords": ["返戻内訳"] },
+    "tttr": { "csv_ids": ["tttr"], "pdf_prefixes": [], "keywords": ["突合点検調整額連絡"] },
+    "shst": { "csv_ids": ["shst"], "pdf_prefixes": [], "keywords": ["突合点検調整額通知"] },
+    "skkg": { "csv_ids": ["skkg"], "pdf_prefixes": [], "keywords": ["資格確認結果連絡書"] },
+    "skks": { "csv_ids": ["skks"], "pdf_prefixes": [], "keywords": ["資格確認結果再審"] },
+    "edbn": { "csv_ids": ["edbn"], "pdf_prefixes": [], "keywords": ["枝番特定"] },
+    "chng": { "csv_ids": ["chng"], "pdf_prefixes": [], "keywords": ["訂正内容確認"] },
+    "sakr": { "csv_ids": ["sakr"], "pdf_prefixes": [], "keywords": ["再審査結果原審"] },
+    "sast": { "csv_ids": ["sast"], "pdf_prefixes": [], "keywords": ["再審査等支払調整"] },
+    "hsst": { "csv_ids": ["hsst"], "pdf_prefixes": ["05_"], "keywords": ["支払調書"] },
+    "dskr": { "csv_ids": ["dskr"], "pdf_prefixes": ["04_"], "keywords": ["電子証明書"] },
+    "uket": { "csv_ids": ["uket"], "pdf_prefixes": [], "keywords": ["受付エラー"] },
+    "rrbs": { "csv_ids": ["rrbs"], "pdf_prefixes": [], "keywords": ["連絡文書"] },
+    "receipt": { "csv_ids": [], "pdf_prefixes": [], "keywords": ["レセプト"] },
+    "rousai": { "csv_ids": [], "pdf_prefixes": [], "keywords": ["労災", "アフターケア"] }
+  },
+  "folders": {
+    "pjry": "01_送信データ集計表",
+    "fixf": "02_請求確定状況",
+    "hasp": "03_受付事務点検ASP結果",
+    "uasp": "04_受付処理結果",
+    "hjry": "05_オンライン受領書",
+    "kasp": "06_オンライン確認試験結果",
+    "fmei": "07_振込額明細",
+    "fggk": "08_振込額合計",
+    "tgft": "09_当座口振込通知書",
+    "zogn": "10_増減点連絡書",
+    "henr": "11_返戻内訳書",
+    "tttr": "12_突合点検調整額連絡票",
+    "shst": "13_突合点検調整額通知票",
+    "skkg": "14_資格確認結果原審査",
+    "skks": "15_資格確認結果再審査",
+    "edbn": "16_枝番特定結果",
+    "chng": "17_レセプト訂正内容確認",
+    "sakr": "18_再審査結果原審どおり",
+    "sast": "19_再審査等支払調整額通知",
+    "hsst": "20_支払調書",
+    "dskr": "21_電子証明書領収書",
+    "uket": "22_受付エラー連絡票",
+    "rrbs": "23_連絡文書",
+    "receipt": "24_レセプト",
+    "rousai": "25_労災関連",
+    "other": "99_その他"
+  },
+  "box_upload": {
+    "enabled": false,
+    "method": "cli",
+    "folder_id": "",
+    "file_request_url": "",
+    "access_token": "",
+    "upload_after_archive": true
+  },
+  "options": {
+    "delete_source_after_move": false,
+    "create_backup": true,
+    "log_level": "INFO",
+    "debug_mode": false
+  }
+}

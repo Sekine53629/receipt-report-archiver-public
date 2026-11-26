@@ -1,0 +1,511 @@
+{
+  "headers": [
+    "ページ番号",
+    "Column",
+    "項目",
+    "Column_1",
+    "Column_2",
+    "Column_3",
+    "説明",
+    "Column_4",
+    "Column_5",
+    "名称",
+    "ファイル名*2",
+    "確認\n試験*1",
+    "記号",
+    "意味",
+    "項目名称",
+    "定義",
+    "備考",
+    "紙",
+    "設定内容",
+    "項",
+    "ﾓｰﾄﾞ",
+    "Column_6",
+    "Column_7",
+    "機械様式番号",
+    "ファイル名＊1",
+    "コード名",
+    "コード",
+    "内容",
+    "コード_1",
+    "内容_1",
+    "コード_2",
+    "内容_2"
+  ],
+  "filename_columns": [
+    "ファイル名*2",
+    "ファイル名＊1"
+  ],
+  "pattern_rows": [
+    {
+      "ファイル名*2": "RTpjryabbcdddddddfff.csv",
+      "名称": "送信データ集計表",
+      "row_number": 98
+    },
+    {
+      "ファイル名*2": "RThaspabbcdddddddfff.csv",
+      "名称": "受付・事務点検ASP結果リスト",
+      "row_number": 99
+    },
+    {
+      "ファイル名*2": "RTuaspabbcdddddddfff.csv",
+      "名称": "受付処理結果リスト",
+      "row_number": 100
+    },
+    {
+      "ファイル名*2": "RTkaspabbcdddddddfff.csv",
+      "名称": "オンライン確認試験結果リスト",
+      "row_number": 101
+    },
+    {
+      "ファイル名*2": "RThjryabbcdddddddfff.csv",
+      "名称": "オンライン受領書",
+      "row_number": 102
+    },
+    {
+      "ファイル名*2": "RTfixfabbcdddddddeefffggg.csv",
+      "名称": "請求確定状況",
+      "row_number": 103
+    },
+    {
+      "ファイル名*2": "RTzognabbcdddddddGYYMM.csv",
+      "名称": "増減点連絡書（電子レセプト分）",
+      "row_number": 104
+    },
+    {
+      "ファイル名*2": "MTzognabbcdddddddGYYMM.csv",
+      "名称": "増減点連絡書（紙レセプト分）",
+      "row_number": 105
+    },
+    {
+      "ファイル名*2": "RThenrabbcdddddddGYYMM.csv",
+      "名称": "返戻内訳書（電子レセプト分）",
+      "row_number": 106
+    },
+    {
+      "ファイル名*2": "MThenrabbcdddddddGYYMM.csv",
+      "名称": "返戻内訳書（紙レセプト分）",
+      "row_number": 107
+    },
+    {
+      "ファイル名*2": "RTedbnabbdddddddYYYYMM.csv",
+      "名称": "枝番特定結果",
+      "row_number": 108
+    },
+    {
+      "ファイル名*2": "RTskkgabbdddddddYYYYMM.csv",
+      "名称": "資格確認結果連絡書（原審査）",
+      "row_number": 109
+    },
+    {
+      "ファイル名*2": "RTskksabbdddddddYYYYMM.csv",
+      "名称": "資格確認結果連絡書（再審査）",
+      "row_number": 110
+    },
+    {
+      "ファイル名*2": "RTchngabbcdddddddhhh.csv",
+      "名称": "レセプト訂正内容確認",
+      "row_number": 111
+    },
+    {
+      "ファイル名*2": "MTfggkabbcdddddddGYYMM.csv",
+      "名称": "振込額合計",
+      "row_number": 112
+    },
+    {
+      "ファイル名*2": "RTfmeiabbcdddddddGYYMM.csv",
+      "名称": "振込額明細（電子レセプト分）",
+      "row_number": 113
+    },
+    {
+      "ファイル名*2": "MTfmeiabbcdddddddGYYMM.csv",
+      "名称": "振込額明細（紙レセプト分）",
+      "row_number": 114
+    },
+    {
+      "ファイル名*2": "MTtgftabbcdddddddGYYMM.csv",
+      "名称": "当座口振込通知書",
+      "row_number": 115
+    },
+    {
+      "ファイル名*2": "MTsastabbcdddddddGYYMM.csv",
+      "名称": "再審査等支払調整額通知票",
+      "row_number": 116
+    },
+    {
+      "ファイル名*2": "MTshstabbcdddddddGYYMM.csv",
+      "名称": "突合点検調整額通知票",
+      "row_number": 117
+    },
+    {
+      "ファイル名*2": "MTsakrabbcdddddddGYYMM.csv",
+      "名称": "再審査結果連絡書（原審どおり）",
+      "row_number": 118
+    },
+    {
+      "ファイル名*2": "MTtttrabbcdddddddGYYMM.csv",
+      "名称": "突合点検調整額連絡票",
+      "row_number": 119
+    },
+    {
+      "ファイル名＊1": "03_MTtgftabbcdddddddYYYYMMhhh.pdf",
+      "名称": "当座口振込通知書",
+      "row_number": 1582
+    },
+    {
+      "ファイル名＊1": "04_MTdskrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "電子証明書発行料等領収証書",
+      "row_number": 1583
+    },
+    {
+      "ファイル名＊1": "05_MThsstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "報酬等支払調書",
+      "row_number": 1584
+    },
+    {
+      "ファイル名＊1": "17_MThenrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "返戻内訳書（紙レセプト分）",
+      "row_number": 1585
+    },
+    {
+      "ファイル名＊1": "21_RThenrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "返戻内訳書（電子レセプト分）",
+      "row_number": 1586
+    },
+    {
+      "ファイル名＊1": "23_MTsastabbcdddddddYYYYMMhhh.pdf",
+      "名称": "再審査等支払調整額通知票（返戻 分）（紙レセプト分）",
+      "row_number": 1587
+    },
+    {
+      "ファイル名＊1": "33_RTsastabbcdddddddYYYYMMhhh.pdf",
+      "名称": "再審査等支払調整額通知票（電子 レセプト分）",
+      "row_number": 1588
+    },
+    {
+      "ファイル名＊1": "35_MTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合再審査調整額通知票（返戻分） （紙レセプト分）",
+      "row_number": 1589
+    },
+    {
+      "ファイル名＊1": "42_RTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合再審査調整額通知票（電子レ セプト分）",
+      "row_number": 1590
+    },
+    {
+      "ファイル名＊1": "44_MTsastabbcdddddddYYYYMMhhh.pdf",
+      "名称": "再審査等支払調整額通知票（補 正・査定分）（紙レセプト分）",
+      "row_number": 1591
+    },
+    {
+      "ファイル名＊1": "45_MTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合再審査調整額通知票（補正・ 査定分）（紙レセプト分）",
+      "row_number": 1592
+    },
+    {
+      "ファイル名＊1": "56_RTuketabbcdddddddYYYYMMhhh.pdf",
+      "名称": "受付エラー連絡票",
+      "row_number": 1593
+    },
+    {
+      "ファイル名＊1": "57_RTskkgabbcdddddddYYYYMMhhh.pdf",
+      "名称": "資格確認結果連絡書（原審査）",
+      "row_number": 1594
+    },
+    {
+      "ファイル名＊1": "58_RTskksabbcdddddddYYYYMMhhh.pdf",
+      "名称": "資格確認結果連絡書（再審査）",
+      "row_number": 1595
+    },
+    {
+      "ファイル名＊1": "60_MTrrbsabbcdddddddYYYYMMhhh.pdf",
+      "名称": "連絡文書",
+      "row_number": 1596
+    },
+    {
+      "ファイル名＊1": "61_MTzognabbcdddddddYYYYMMhhh.pdf",
+      "名称": "増減点連絡書（紙レセプト分）",
+      "row_number": 1597
+    },
+    {
+      "ファイル名＊1": "89_RTzognabbcdddddddYYYYMMhhh.pdf",
+      "名称": "増減点連絡書（電子レセプト分）",
+      "row_number": 1598
+    },
+    {
+      "ファイル名＊1": "90_MTtttrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額連絡票（薬局）（紙 レセプト分）",
+      "row_number": 1599
+    },
+    {
+      "ファイル名＊1": "91_MTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額通知票（薬局）（紙 レセプト分）",
+      "row_number": 1600
+    },
+    {
+      "ファイル名＊1": "92_MTsakrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "再審査結果連絡書（原審どおり）",
+      "row_number": 1601
+    },
+    {
+      "ファイル名＊1": "94_MTtttrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額連絡票（薬局）（再 審査）",
+      "row_number": 1602
+    },
+    {
+      "ファイル名＊1": "95_MTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額通知票（薬局）（再 審査）",
+      "row_number": 1603
+    },
+    {
+      "ファイル名＊1": "96_RTtttrabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額連絡票（薬局）（電 子レセプト分）",
+      "row_number": 1604
+    },
+    {
+      "ファイル名＊1": "97_RTshstabbcdddddddYYYYMMhhh.pdf",
+      "名称": "突合点検調整額通知票（薬局）（電 子レセプト分）",
+      "row_number": 1605
+    },
+    {
+      "コード名": "都道府県コ ード",
+      "コード": "01",
+      "内容": "北海道",
+      "row_number": 1660
+    },
+    {
+      "コード": "02",
+      "内容": "青森",
+      "row_number": 1661
+    },
+    {
+      "コード": "03",
+      "内容": "岩手",
+      "row_number": 1662
+    },
+    {
+      "コード": "04",
+      "内容": "宮城",
+      "row_number": 1663
+    },
+    {
+      "コード": "05",
+      "内容": "秋田",
+      "row_number": 1664
+    },
+    {
+      "コード": "06",
+      "内容": "山形",
+      "row_number": 1665
+    },
+    {
+      "コード": "07",
+      "内容": "福島",
+      "row_number": 1666
+    },
+    {
+      "コード": "08",
+      "内容": "茨城",
+      "row_number": 1667
+    },
+    {
+      "コード": "09",
+      "内容": "栃木",
+      "row_number": 1668
+    },
+    {
+      "コード": "10",
+      "内容": "群馬",
+      "row_number": 1669
+    },
+    {
+      "コード": "11",
+      "内容": "埼玉",
+      "row_number": 1670
+    },
+    {
+      "コード": "12",
+      "内容": "千葉",
+      "row_number": 1671
+    },
+    {
+      "コード": "13",
+      "内容": "東京",
+      "row_number": 1672
+    },
+    {
+      "コード": "14",
+      "内容": "神奈川",
+      "row_number": 1673
+    },
+    {
+      "コード": "15",
+      "内容": "新潟",
+      "row_number": 1674
+    },
+    {
+      "コード": "16",
+      "内容": "富山",
+      "row_number": 1675
+    },
+    {
+      "コード名": "理由番号コード （紙レセプト）",
+      "コード": "000011",
+      "内容": "資格関係等",
+      "row_number": 1676
+    },
+    {
+      "コード": "000012",
+      "row_number": 1677
+    },
+    {
+      "コード": "000013",
+      "row_number": 1678
+    },
+    {
+      "コード": "000014",
+      "row_number": 1679
+    },
+    {
+      "コード": "000015",
+      "row_number": 1680
+    },
+    {
+      "コード": "000016",
+      "row_number": 1681
+    },
+    {
+      "コード": "000017",
+      "row_number": 1682
+    },
+    {
+      "コード": "000018",
+      "row_number": 1683
+    },
+    {
+      "コード": "000019",
+      "row_number": 1684
+    },
+    {
+      "コード": "000020",
+      "row_number": 1685
+    },
+    {
+      "コード": "000021",
+      "row_number": 1686
+    },
+    {
+      "コード": "000022",
+      "row_number": 1687
+    },
+    {
+      "コード": "000023",
+      "row_number": 1688
+    },
+    {
+      "コード": "000024",
+      "row_number": 1689
+    },
+    {
+      "コード": "000025",
+      "row_number": 1690
+    },
+    {
+      "コード": "000030",
+      "内容": "診療内容 ・事務上",
+      "row_number": 1691
+    },
+    {
+      "コード": "000041",
+      "row_number": 1692
+    },
+    {
+      "コード": "000042",
+      "row_number": 1693
+    },
+    {
+      "コード": "000043",
+      "row_number": 1694
+    },
+    {
+      "コード": "000044",
+      "row_number": 1695
+    },
+    {
+      "コード": "000045",
+      "row_number": 1696
+    },
+    {
+      "コード": "000046",
+      "row_number": 1697
+    },
+    {
+      "コード": "000047",
+      "row_number": 1698
+    },
+    {
+      "コード": "000048",
+      "row_number": 1699
+    },
+    {
+      "コード": "000049",
+      "row_number": 1700
+    },
+    {
+      "コード": "000050",
+      "row_number": 1701
+    },
+    {
+      "コード": "000051",
+      "row_number": 1702
+    },
+    {
+      "コード": "000052",
+      "row_number": 1703
+    },
+    {
+      "コード": "000060",
+      "row_number": 1704
+    },
+    {
+      "コード名": "理由番号コード （電子レセプト）",
+      "コード": "100001 ※",
+      "内容": "資格確認",
+      "row_number": 1705
+    },
+    {
+      "コード": "100003 ※",
+      "row_number": 1706
+    },
+    {
+      "コード": "100011",
+      "内容": "資格関係等",
+      "row_number": 1707
+    },
+    {
+      "コード": "100012",
+      "row_number": 1708
+    },
+    {
+      "コード": "100013",
+      "row_number": 1709
+    },
+    {
+      "コード": "100014",
+      "row_number": 1710
+    },
+    {
+      "コード": "100016",
+      "row_number": 1711
+    },
+    {
+      "コード": "100017",
+      "row_number": 1712
+    },
+    {
+      "コード": "100018",
+      "row_number": 1713
+    }
+  ]
+}
